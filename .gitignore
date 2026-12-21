@@ -1,0 +1,21 @@
+# ARA 3098 · Myth Chronicler — local-first single-page agent
+# Dependencies (none required, but keep the tree clean)
+node_modules/
+
+# Logs and runtime files
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local exports of personal chronicles — never commit user data
+*.chronicle.json
+exports/
